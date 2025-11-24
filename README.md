@@ -27,7 +27,7 @@
 <img width="959" height="503" alt="TableFin" src="https://github.com/user-attachments/assets/7f9d45ec-bfb9-4b95-81d9-f7fffca58c53" />
 
 #### Vidéo 
-https://github.com/user-attachments/assets/fadd4447-476e-412d-b87d-8cf6c9b118f4
+https://github.com/user-attachments/assets/21fcff2f-9797-4f61-9200-64164d061707
 
 
 
